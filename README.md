@@ -26,8 +26,8 @@ Je conçois des applications web, mobiles et IoT de bout en bout : du capteur au
 |---|---|---|
 | [👃 La bibliothèque des odeurs](https://github.com/seyidmedsalem/bibliotheque-odeurs) | Nez électronique IoT qui apprend à reconnaître, dater et cartographier les odeurs, avec app iOS et dashboard web | ESP32 · MQTT · Docker · Swift · Web |
 | [🌱 Arrosage intelligent IoT](https://github.com/seyidmedsalem/irrigation-project) | Surveillance et automatisation de l'arrosage en temps réel | ESP32 · MQTT · Node.js · WebSockets · React |
-| [🏆 Plateforme de tournois sportifs](https://github.com/seyidmedsalem/ahmedsalem-seyid-examen25-26) | Architecture microservices : équipes, tournois, matchs | Spring Boot · Eureka · Gateway · Config · Docker |
-| [🛒 Microservices e-commerce](https://github.com/seyidmedsalem/-testmicroservices-springboot) | Produits, clients, commandes avec communication inter-services | Spring Boot · OpenFeign · Spring Cloud · Docker |
+| [🏆 Plateforme de tournois sportifs](https://github.com/seyidmedsalem/tournois-microservices-springboot) | Architecture microservices : équipes, tournois, matchs | Spring Boot · Eureka · Gateway · Config · Docker |
+| [🛒 Microservices e-commerce](https://github.com/seyidmedsalem/ecommerce-microservices-springboot) | Produits, clients, commandes avec communication inter-services | Spring Boot · OpenFeign · Spring Cloud · Docker |
 
 ---
 
