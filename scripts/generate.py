@@ -107,7 +107,8 @@ def projects():
     cards = [("odeurs", "Bibliothèque des odeurs", ["Un nez électronique qui reconnaît,", "date et cartographie les odeurs."], "ESP32 · MQTT · Python · Swift", CORAL),
              ("irrigation", "Arrosage intelligent", ["Surveille l'humidité du sol et", "automatise l'arrosage en direct."], "ESP32 · Node.js · React", GREEN),
              ("tournois", "Tournois sportifs", ["Calendrier, scores et classement", "en microservices."], "Spring Boot · Eureka · Docker", CYAN),
-             ("ecommerce", "Boutique e-commerce", ["Stock sans survente, commandes", "et suivi, en microservices."], "Spring Boot · OpenFeign · Docker", VIOLET)]
+             ("ecommerce", "Boutique e-commerce", ["Stock sans survente, commandes", "et suivi, en microservices."], "Spring Boot · OpenFeign · Docker", VIOLET),
+             ("ascenseur", "Ascenseur intelligent", ["Un algorithme prédictif choisit la", "cabine et réduit l'attente."], "Java · Threads · Swing", "#FFC15E")]
     for i, (key, title, desc, tech, color) in enumerate(cards):
         defs = f'<radialGradient id="p" cx=".3" cy=".28" r=".9"><stop offset="0" stop-color="#fff"/><stop offset=".3" stop-color="{color}"/><stop offset="1" stop-color="#10163A"/></radialGradient>'
         ring = f'<ellipse rx="58" ry="12" fill="none" stroke="{color}" stroke-width="3" opacity=".7" transform="rotate(-20)"/>' if i % 2 == 0 else '<circle r="4" fill="#fff"><animateMotion dur="14s" repeatCount="indefinite" path="M50 0A50 20 0 1 1 -50 0A50 20 0 1 1 50 0Z"/></circle>'

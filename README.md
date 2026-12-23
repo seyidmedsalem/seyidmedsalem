@@ -19,6 +19,7 @@
   <a href="https://github.com/seyidmedsalem/irrigation-project"><img src="assets/projet-irrigation.svg" width="410" alt="Arrosage intelligent : surveille l'humidité du sol et automatise l'arrosage. ESP32, Node.js, React."></a>
   <a href="https://github.com/seyidmedsalem/tournois-microservices-springboot"><img src="assets/projet-tournois.svg" width="410" alt="Tournois sportifs : calendrier, scores et classement en microservices. Spring Boot, Eureka, Docker."></a>
   <a href="https://github.com/seyidmedsalem/ecommerce-microservices-springboot"><img src="assets/projet-ecommerce.svg" width="410" alt="Boutique e-commerce : stock sans survente, commandes et suivi en microservices. Spring Boot, OpenFeign, Docker."></a>
+  <a href="https://github.com/seyidmedsalem/ascenseur-intelligent"><img src="assets/projet-ascenseur.svg" width="410" alt="Ascenseur intelligent : un algorithme prédictif choisit la cabine et réduit l'attente. Java, Threads, Swing."></a>
 </p>
 
 ## 🪐 Mon système solaire
@@ -49,6 +50,7 @@
 
 ## 🛰️ Journal de bord
 
+- **NIC.mr**, registre des domaines .mr (juillet – septembre 2026), stagiaire en réseaux et services Internet : serveurs web et messagerie, DNS, DHCP, NTP
 - **Syskat Technologie** (2024), stagiaire en développement : application de gestion de pharmacie
 - **NIC.mr**, registre des domaines .mr (2023), stagiaire développeur web : suivi de l'état des domaines avec tableau de bord
 
