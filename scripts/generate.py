@@ -7,8 +7,8 @@ from html import escape
 from pathlib import Path
 
 LOGIN = "seyidmedsalem"
-# Le portfolio contient beaucoup de HTML/CSS généré : il fausserait la répartition des langages.
-IGNORED_REPOS = {"seyidmedsalem.github.io"}
+# Le portfolio et ce dépôt de profil ne sont pas comptés comme des projets.
+IGNORED_REPOS = {"seyidmedsalem.github.io", LOGIN}
 OUT = Path(__file__).resolve().parent.parent / "assets"
 FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
 CYAN, CORAL, GREEN, VIOLET, TEXT, MUTED = "#67E8F9", "#FF6F61", "#8FE3B0", "#A5B4FC", "#FFFFFF", "#B9C0E0"
@@ -122,7 +122,7 @@ def projects():
 def fetch():
     query = """query($login:String!){user(login:$login){
       contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}
-      repositories(first:100,ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC){nodes{name languages(first:10){edges{size node{name color}}}}}}}"""
+      repositories(first:100,ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC){nodes{name primaryLanguage{name color} languages(first:10){edges{size node{name color}}}}}}}"""
     req = urllib.request.Request("https://api.github.com/graphql",
                                  json.dumps({"query": query, "variables": {"login": LOGIN}}).encode(),
                                  {"Authorization": "Bearer " + os.environ["GITHUB_TOKEN"], "User-Agent": "profile-readme"})
@@ -165,26 +165,32 @@ def galaxy(user):
     for i, (value, label) in enumerate([(cal["totalContributions"], "contributions"), (sum(1 for c in counts if c), "jours actifs"), (best, "jours d'affilée")]):
         body += text(x0 + i * 118, 108, value, 34, [CYAN, GREEN, "#FFC15E"][i], 800) + text(x0 + i * 118, 131, label, 14, MUTED)
 
-    sizes, colors = {}, {}
+    # Langage principal de chaque projet, puis les autres langages de code par volume
+    projects_by_lang, colors, sizes = {}, {}, {}
     for repo in user["repositories"]["nodes"]:
-        if repo["name"] in IGNORED_REPOS:
+        main = repo["primaryLanguage"]
+        if repo["name"] in IGNORED_REPOS or not main:
             continue
+        projects_by_lang[main["name"]] = projects_by_lang.get(main["name"], 0) + 1
+        colors[main["name"]] = main["color"] or MUTED
         for e in repo["languages"]["edges"]:
-            n = e["node"]["name"]
-            sizes[n] = sizes.get(n, 0) + e["size"]
-            colors[n] = e["node"]["color"] or MUTED
-    total = sum(sizes.values()) or 1
-    top = sorted(sizes.items(), key=lambda kv: -kv[1])[:6]
-    body += text(x0, 184, "Langages de mes projets publics", 15, TEXT, 600)
+            sizes[e["node"]["name"]] = sizes.get(e["node"]["name"], 0) + e["size"]
+    total = sum(projects_by_lang.values()) or 1
+    top = sorted(projects_by_lang.items(), key=lambda kv: (-kv[1], kv[0]))[:4]
+    not_code = {"HTML", "CSS", "Dockerfile", "Shell", "Makefile"}
+    others = [n for n in sorted(sizes, key=lambda n: -sizes[n]) if n not in projects_by_lang and n not in not_code][:3]
+    body += text(x0, 184, "Langage principal de mes projets publics", 15, TEXT, 600)
     bar, x = "", 0.0
-    for n, s in top:
-        w = 330 * s / total
+    for n, c in top:
+        w = 330 * c / total
         bar += f'<rect x="{x0 + x:.1f}" y="198" width="{w:.1f}" height="11" fill="{colors[n]}"/>'
         x += w
     body += f'<clipPath id="bar"><rect x="{x0}" y="198" width="330" height="11" rx="5.5"/></clipPath><g clip-path="url(#bar)"><rect x="{x0}" y="198" width="330" height="11" fill="#2B3A8A"/>{bar}</g>'
-    for i, (n, s) in enumerate(top):
-        lx, ly = x0 + (i % 2) * 170, 240 + (i // 2) * 27
-        body += f'<circle cx="{lx + 5}" cy="{ly - 5}" r="5" fill="{colors[n]}"/>' + text(lx + 18, ly, f"{n} {100 * s / total:.0f} %", 14.5, MUTED)
+    for i, (n, c) in enumerate(top):
+        lx, ly = x0 + (i % 2) * 175, 240 + (i // 2) * 27
+        body += f'<circle cx="{lx + 5}" cy="{ly - 5}" r="5" fill="{colors[n]}"/>' + text(lx + 18, ly, f"{n} · {c} projet{'s' if c > 1 else ''}", 14.5, MUTED)
+    if others:
+        body += text(x0, 298, "Aussi utilisés : " + ", ".join(others), 14.5, MUTED)
     body += text(x0, 334, "Une étoile par jour : plus elle brille, plus j'ai codé.", 13, "#8C94BD")
     svg("galaxie.svg", 840, 360, f"{cal['totalContributions']} contributions sur un an, représentées en galaxie", body,
         "@keyframes spin{to{transform:rotate(360deg)}} .spin{animation:spin 240s linear infinite}",
