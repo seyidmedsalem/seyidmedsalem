@@ -1,14 +1,35 @@
-# Salut, je suis Seyid Cheikh 👋
+<p align="center">
+  <a href="https://seyidmedsalem.github.io"><img src="assets/header.svg" width="840" alt="Seyid Cheikh, développeur Full-Stack à Rabat. Disponible pour un stage PFE en 2027."></a>
+</p>
 
-**Développeur Full-Stack** · Étudiant en Master *Ingénierie du Développement Logiciel et Décisionnel* à l'Université Mohammed V de Rabat.
+<p align="center">
+  <a href="https://seyidmedsalem.github.io"><b>🪐 Explorer mon portfolio</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/seyid-cheikh"><b>💼 LinkedIn</b></a>
+</p>
 
-Je conçois des applications web, mobiles et IoT de bout en bout : du capteur au tableau de bord, du back-end à l'app iOS.
+Étudiant en Master *Ingénierie du Développement Logiciel et Décisionnel* à l'Université Mohammed V de Rabat, je conçois des applications de bout en bout : du capteur au tableau de bord, du back-end à l'app iOS.
 
-🎯 **Je recherche un stage de fin d'études (PFE)** en développement logiciel.
+🎯 **Je recherche un stage de fin d'études (PFE) en développement logiciel pour 2027.**
 
----
+## 🚀 Missions
 
-### 🛠️ Stack
+<p align="center">
+  <a href="https://github.com/seyidmedsalem/bibliotheque-odeurs"><img src="assets/projet-odeurs.svg" width="410" alt="Bibliothèque des odeurs : nez électronique qui reconnaît, date et cartographie les odeurs. ESP32, MQTT, Python, Swift."></a>
+  <a href="https://github.com/seyidmedsalem/irrigation-project"><img src="assets/projet-irrigation.svg" width="410" alt="Arrosage intelligent : surveille l'humidité du sol et automatise l'arrosage. ESP32, Node.js, React."></a>
+  <a href="https://github.com/seyidmedsalem/tournois-microservices-springboot"><img src="assets/projet-tournois.svg" width="410" alt="Tournois sportifs : calendrier, scores et classement en microservices. Spring Boot, Eureka, Docker."></a>
+  <a href="https://github.com/seyidmedsalem/ecommerce-microservices-springboot"><img src="assets/projet-ecommerce.svg" width="410" alt="Boutique e-commerce : stock sans survente, commandes et suivi en microservices. Spring Boot, OpenFeign, Docker."></a>
+</p>
+
+## 🪐 Mon système solaire
+
+<p align="center">
+  <img src="assets/stack.svg" width="840" alt="Ma stack : Java, Spring Boot, Python, Node.js, Laravel, React, JavaScript, HTML/CSS, Swift, ESP32, MQTT, Docker, SQL, Git.">
+</p>
+
+<details>
+<summary><b>Toute ma stack en détail</b></summary>
+<br>
 
 | Domaine | Technologies |
 |---|---|
@@ -18,31 +39,17 @@ Je conçois des applications web, mobiles et IoT de bout en bout : du capteur au
 | IoT | ESP32 · MQTT (Mosquitto) |
 | Données & DevOps | SQL · Docker · docker-compose · Git |
 
----
+</details>
 
-### 🚀 Projets phares
+## 🌌 Ma galaxie de contributions
 
-| Projet | Description | Stack |
-|---|---|---|
-| [👃 La bibliothèque des odeurs](https://github.com/seyidmedsalem/bibliotheque-odeurs) | Nez électronique IoT qui apprend à reconnaître, dater et cartographier les odeurs, avec app iOS et dashboard web | ESP32 · MQTT · Docker · Swift · Web |
-| [🌱 Arrosage intelligent IoT](https://github.com/seyidmedsalem/irrigation-project) | Surveillance et automatisation de l'arrosage en temps réel | ESP32 · MQTT · Node.js · WebSockets · React |
-| [🏆 Plateforme de tournois sportifs](https://github.com/seyidmedsalem/tournois-microservices-springboot) | Architecture microservices : équipes, tournois, matchs | Spring Boot · Eureka · Gateway · Config · Docker |
-| [🛒 Microservices e-commerce](https://github.com/seyidmedsalem/ecommerce-microservices-springboot) | Produits, clients, commandes avec communication inter-services | Spring Boot · OpenFeign · Spring Cloud · Docker |
+<p align="center">
+  <img src="assets/galaxie.svg" width="840" alt="Mes contributions GitHub de l'année, une étoile par jour, et les langages de mes projets publics.">
+</p>
 
----
+## 🛰️ Journal de bord
 
-### 💼 Expérience
+- **Syskat Technologie** (2024), stagiaire en développement : application de gestion de pharmacie
+- **NIC.mr**, registre des domaines .mr (2023), stagiaire développeur web : suivi de l'état des domaines avec tableau de bord
 
-**Stagiaire en développement** — Syskat Technologie (2024) · application de gestion de pharmacie
-
-**Stagiaire développeur web** — NIC.mr, registre des domaines .mr (2023) · suivi de l'état des domaines avec tableau de bord
-
----
-
-### 🌍 Langues
-
-Arabe (natif) · Français (courant) · Anglais (B2)
-
-### 📫 Me contacter
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-seyid--cheikh-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seyid-cheikh)
+🌍 Arabe (natif) · Français (courant) · Anglais (B2)
