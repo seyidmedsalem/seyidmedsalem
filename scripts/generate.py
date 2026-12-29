@@ -127,7 +127,7 @@ def projets():
                  + text(106, 131, tech, 14, "#93C5FD", mono=True)
                  + text(386, 131, lien + " ↗", 14, BLANC, 600, "end")
                  + '<rect x=".75" y=".75" width="408.5" height="150.5" rx="15.500" fill="none" stroke="#60A5FA" stroke-opacity=".35" stroke-width="1.5"/>')
-        svg(f"projet-{cle}.svg", 410, 152, titre, corps, defs='<linearGradient id="bleu" x2="0" y2="1"><stop stop-color="#5B9BFF"/><stop offset="1" stop-color="#1D4ED8"/></linearGradient>'
+        svg(f"carte-{cle}.svg", 410, 152, titre, corps, defs='<linearGradient id="bleu" x2="0" y2="1"><stop stop-color="#5B9BFF"/><stop offset="1" stop-color="#1D4ED8"/></linearGradient>'
             '<linearGradient id="clair" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#BFD7FF"/></linearGradient><clipPath id="ic"><rect width="64" height="64" rx="15"/></clipPath>')
 
 
