@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 152" width="410" height="152" role="img" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<title>Arrosage</title>
+<defs>
+<linearGradient id="nuit" x2="0" y2="1"><stop stop-color="#03050F"/><stop offset=".6" stop-color="#0A1430"/><stop offset="1" stop-color="#14224F"/></linearGradient>
+<radialGradient id="lueur" cx="0.12" cy="0.1" r=".7"><stop stop-color="#2F5BD8" stop-opacity=".55"/><stop offset="1" stop-color="#2F5BD8" stop-opacity="0"/></radialGradient>
+<clipPath id="carte"><rect width="410" height="152" rx="16"/></clipPath>
+<linearGradient id="bleu" x2="0" y2="1"><stop stop-color="#5B9BFF"/><stop offset="1" stop-color="#1D4ED8"/></linearGradient><linearGradient id="clair" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#BFD7FF"/></linearGradient><clipPath id="ic"><rect width="64" height="64" rx="15"/></clipPath></defs>
+<style>
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#carte)"><rect width="410" height="152" fill="url(#nuit)"/><rect width="410" height="152" fill="url(#lueur)"/>
+<g transform="translate(24 24)"><rect width="64" height="64" rx="15" fill="url(#bleu)"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5c3.5 4.3 5.5 7.3 5.5 10a5.5 5.5 0 0 1-11 0c0-2.7 2-5.700 5.5-10Z"/><path d="M12 16.5a3 3 0 0 0 3-3"/></g></g><text x="106" y="47" font-size="21" fill="#F5F5F7" font-weight="700" text-anchor="start" >Arrosage</text><text x="106" y="76" font-size="16.5" fill="#C9D2EA" font-weight="400" text-anchor="start" >Surveille l&#x27;humidité du sol</text><text x="106" y="99" font-size="16.5" fill="#C9D2EA" font-weight="400" text-anchor="start" >et automatise l&#x27;arrosage.</text><text x="106" y="131" font-size="14" fill="#93C5FD" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" >ESP32 · Node.js · React</text><text x="386" y="131" font-size="14" fill="#F5F5F7" font-weight="600" text-anchor="end" >Code ↗</text><rect x=".75" y=".75" width="408.5" height="150.5" rx="15.500" fill="none" stroke="#60A5FA" stroke-opacity=".35" stroke-width="1.5"/></g>
+</svg>
