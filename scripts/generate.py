@@ -93,7 +93,7 @@ def header():
              + f'<text x="40" y="357" font-size="20" fill="#D4D9E8">Développeur <tspan fill="{CIEL}" font-weight="700">Full-Stack</tspan></text>'
              + text(40, 387, "Master 2 à Rabat. Stage PFE en 2027.", 17, "#D4D9E8")
              + text(800, 306, "Nouakchott → Rabat", 17, BLANC, 500, "end"))
-    svg("header.svg", 840, 420, "Seyid Ahmedsalem Cheikh, développeur Full-Stack. Master 2 à Rabat, stage PFE en 2027.", corps,
+    svg("traversee.svg", 840, 420, "Seyid Ahmedsalem Cheikh, développeur Full-Stack. Master 2 à Rabat, stage PFE en 2027.", corps,
         "@keyframes px{from{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:0}} .px{transform-box:fill-box;transform-origin:center;animation:px 1.9s cubic-bezier(.2,.8,.2,1) both}" + LUM,
         '<linearGradient id="sable" x2="0" y2="1"><stop stop-color="#1B2A5C"/><stop offset="1" stop-color="#25356F"/></linearGradient>')
 

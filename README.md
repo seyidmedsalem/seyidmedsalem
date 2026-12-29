@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://seyidmedsalem.github.io"><img src="assets/header.svg" width="840" alt="Seyid Ahmedsalem Cheikh, développeur Full-Stack. Master 2 à Rabat, stage PFE en 2027. De Nouakchott à Rabat."></a>
+  <a href="https://seyidmedsalem.github.io"><img src="assets/traversee.svg" width="840" alt="Seyid Ahmedsalem Cheikh, développeur Full-Stack. Master 2 à Rabat, stage PFE en 2027. De Nouakchott à Rabat."></a>
 </p>
 
 <p align="center">
